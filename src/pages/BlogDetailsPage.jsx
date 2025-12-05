@@ -18,7 +18,7 @@ export default function BlogDetailsPage({ blogs }) {
   }
 
   return (
-    <article className="max-w-4xl mx-auto mt-12">
+    <article className="max-w-5xl mx-auto mt-12">
       <ScrollToTop/>
       <p className="text-xs uppercase tracking-wide text-emerald-700 mb-1">
         {blog.category} •{' '}
